@@ -1,0 +1,9 @@
+<resources>
+    <style name="HQ.Outlined" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundMode">outline</item>
+        <item name="boxStrokeColor">@color/hq_purple</item>
+        <item name="hintTextColor">@color/hq_text_dim</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textColorHint">@color/hq_text_dim</item>
+    </style>
+</resources>
